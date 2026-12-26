@@ -1,0 +1,9 @@
+dist/
+*.exe
+*.log
+*.TMP
+*.lnk
+.edge-profile/
+wall-config.txt
+Thumbs.db
+.DS_Store
